@@ -1,0 +1,571 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LionTech Software Solutions</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg,#0b3d91,#0077cc);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .logo {
+            width: 300px;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background: #002855;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 15px;
+                font-weight: bold;
+            }
+
+                nav a:hover {
+                    color: #4db8ff;
+                }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .section-title {
+            color: #0b3d91;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+        }
+
+        .hero {
+            text-align: center;
+        }
+
+            .hero h2 {
+                font-size: 2rem;
+                margin-bottom: 20px;
+            }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,.15);
+            transition: .3s;
+        }
+
+        .product-logo{
+             width:200px;
+            height:auto;
+            display:block;
+            margin:0 auto 15px auto;
+        }
+
+            .card:hover {
+                transform: translateY(-8px);
+            }
+
+            .card h3 {
+                color: #0b3d91;
+                margin-bottom: 10px;
+            }
+
+        .price {
+            font-size: 1.2rem;
+            color: #0077cc;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+            gap: 20px;
+        }
+
+        .demo-box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,.15);
+        }
+
+            .demo-box img {
+                width: 100%;
+                border-radius: 10px;
+                margin-top: 10px;
+            }
+
+        .ai-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,.15);
+        }
+
+        .ai-container{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:40px;
+        }
+
+        .ai-logo{
+            width:250px;
+            height:auto;
+        }
+
+        .ai-text{
+        flex:1;
+        }
+
+        .ai-button{
+            display:inline-block;
+            background:#0077cc;
+            color:white;
+            text-decoration:none;
+            padding:12px 24px;
+            border-radius:8px;
+            font-weight:bold;
+            margin-top:20px;
+            transition:.3s;
+}
+
+.ai-button:hover{
+    background:#005fa3;
+}
+
+        .contact {
+            background: #002855;
+            color: white;
+            text-align: center;
+        }
+
+            .contact a {
+                color: #7fd3ff;
+            }
+
+        footer {
+            background: #001833;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        @media(max-width:768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav a {
+                display: block;
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <!-- Replace with your Lion logo image -->
+        <img src="liontechLogo.png" alt="LionTech Software Solutions Logo" class="logo">
+
+        <h1>LionTech Software Solutions</h1>
+
+        <p><strong>Simplifying Everyday Tasks Through Smart Software Solutions</strong></p>
+
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Our Software Products</a>
+        <a href="#ai">AI Assistant</a>
+        <a href="#demo">Software Demo</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+
+        <h2 class="section-title">Welcome to LionTech Software Solutions</h2>
+
+        <div class="hero">
+
+            <h2>125+ Programs. One Powerful Assistant.</h2>
+
+            <p>
+                LionTech Software Solutions develops innovative software
+                designed to combine education, productivity, health,
+                entertainment, finance, business, travel, and automotive
+                tools into one convenient platform.
+            </p>
+
+            <br>
+
+            <h3>Mission</h3>
+
+            <p>
+                To create innovative digital assistants that combine
+                education, health, productivity and entertainment tools
+                into accessible software solutions that save users time
+                and simplify everyday tasks.
+            </p>
+
+            <br>
+
+            <h3>Vision</h3>
+
+            <p>
+                To become a leading provider of intelligent personal
+                software solutions that help individuals and businesses
+                make informed decisions and improve daily productivity.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="products">
+
+        <h2 class="section-title">Our Software Products</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>LionX Virtual Assistant</h3>
+
+                <img src="lionxAvatar.png"
+                alt="LionX Logo"
+                class="product-logo">
+                <p>
+                    Complete software suite featuring 125+ programs across
+                    19 categories including education, finance,
+                    travel, health, business, auto tools,
+                    vectors, pointers, GPA calculator and task tracker.
+                </p>
+
+                <div class="price">$74.99</div>
+            </div>
+
+            <div class="card">
+                <h3>Lion Wellness</h3>
+                <img src="healthLogo.png"
+                alt="Lion Wellness Logo"
+                class="product-logo">
+
+                <ul>
+                    <li>BMI Calculator</li>
+                    <li>Calorie Calculator</li>
+                    <li>Water Intake Calculator</li>
+                    <li>Heart Rate Check</li>
+                    <li>Wellness Challenges</li>
+                </ul>
+
+                <div class="price">$34.99</div>
+            </div>
+
+            <div class="card">
+                <h3>Lion Play</h3>
+                <img src="entertainmentLogo.png"
+                alt="Lion Play Logo"
+                class="product-logo">
+
+                <ul>
+                    <li>Tic-Tac-Toe</li>
+                    <li>Phillies Quiz</li>
+                    <li>T-Shirt Quiz</li>
+                    <li>Interactive Classes</li>
+                </ul>
+
+                <div class="price">$24.99</div>
+
+                
+            </div>
+
+            <div class="card">
+                <h3>Lion Travel</h3>
+
+                <img src="travelLogo.png"
+                alt="Lion Travel Logo"
+                class="product-logo">
+
+                <ul>
+                    <li>Currency Conversion</li>
+                    <li>Dollars</li>
+                    <li>Euros</li>
+                    <li>Pesos</li>
+                    <li>Rupees</li>
+                    <li>Yen</li>
+                </ul>
+
+                <div class="price">$14.99</div>
+            </div>
+
+            <div class="card">
+                <h3>Lion Finance</h3>
+
+                <img src="lionFinanceLogo.png"
+                alt="Lion Finance Logo"
+                class="product-logo">
+
+                <ul>
+                    <li>Budget Tracker</li>
+                    <li>Savings Planner</li>
+                    <li>Debt Calculator</li>
+                    <li>Loan Calculator</li>
+                    <li>Interest Calculators</li>
+                </ul>
+
+                <div class="price">$34.99</div>
+            </div>
+
+            <div class="card">
+                <h3>Lion Business</h3>
+
+                <img src="lionBusinessLogo.png"
+                alt="Lion Business Logo"
+                class="product-logo">
+
+                <ul>
+                    <li>Landscape Job Tracker</li>
+                    <li>Invoice Generator</li>
+                    <li>Expense Tracker</li>
+                    <li>Inventory Calculator</li>
+                    <li>Profit Margin Calculator</li>
+                </ul>
+
+                <div class="price">$34.99</div>
+            </div>
+
+            <div class="card">
+                <h3>Lion AutoAssist</h3>
+
+                <img src="lionAutoLogo.png"
+                alt="Lion Auto Logo"
+                class="product-logo">
+
+                <ul>
+                    <li>Vehicle Trade-In Analyzer</li>
+                    <li>Car Loan Planner</li>
+                    <li>Trip Cost Calculator</li>
+                </ul>
+
+                <div class="price">$14.99</div>
+
+                
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="ai">
+
+        <h2 class="section-title">LionHelper AI Assistant</h2>
+
+        <div class="ai-box">
+
+    <div class="ai-container">
+
+       <div class="ai-text">
+
+    <h3>Your Virtual Customer Support Agent</h3>
+
+    <p>
+        LionHelper AI Assistant helps customers understand
+        LionTech products, compare pricing, learn software
+        features, and discover which software package best
+        fits their needs.
+    </p>
+
+    <br>
+
+    <h3>Capabilities</h3>
+
+    <ul>
+        <li>Explains all LionTech products</li>
+        <li>Provides pricing information</li>
+        <li>Answers customer questions</li>
+        <li>Describes software features</li>
+        <li>Guides customers to the best product</li>
+        <li>Compares LionTech products and pricing</li>
+    </ul>
+
+    <br>
+
+    <p>
+        For additional assistance, contact:
+        <strong>liontechsupport@gmail.com</strong>
+    </p>
+
+    <br>
+
+    <a href="https://aistudio.psu.edu/chat/31e0bb4d-5b53-47d5-9d6f-faf95b366c83"
+       target="_blank"
+       class="ai-button">
+       Launch LionHelper AI Assistant
+    </a>
+
+</div>
+
+        <img src="lionxAvatar.png"
+             alt="LionHelper AI Assistant Logo"
+             class="ai-logo">
+
+    </div>
+
+</div>
+
+    </section>
+
+    <section id="demo">
+
+        <h2 class="section-title">Software Demonstrations</h2>
+
+        <div class="demo-grid">
+
+            <div class="demo-box">
+                <h3>C++ Virtual Assistant</h3>
+                <p>
+                    Demonstrates LionX's 19 category menu system with over
+                    125 integrated programs.
+                </p>
+
+                <img src="menuSS.png"
+                     alt="Screenshot of LionX Virtual Assistant">
+            </div>
+
+            <div class="demo-box">
+                <h3>Vector Operations</h3>
+                <p>
+                    Demonstrates data analysis, collections,
+                    calculators, and tracking applications.
+                </p>
+
+                <img src="vectorSS.png"
+                     alt="Vector operations screenshot">
+            </div>
+
+            <div class="demo-box">
+                <h3>Pointer Operations</h3>
+                <p>
+                    Demonstrates financial, mathematical,
+                    and game-related calculations using pointers.
+                </p>
+
+                <img src="pointerSS.png"
+                     alt="Pointer operations screenshot">
+            </div>
+
+            <div class="demo-box">
+                <h3>Software Product Gallery</h3>
+
+                <ul>
+                    <li>Lion Wellness</li>
+                    <li>Lion Play</li>
+                    <li>Lion Travel</li>
+                    <li>Lion Finance</li>
+                    <li>Lion Business</li>
+                    <li>Lion AutoAssist</li>
+                </ul>
+
+                <img src="productSS.png"
+                     alt="Screenshot of LionTech software products">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="contact">
+
+        <h2>Contact & Services</h2>
+
+        <p>
+            Email: <a href="mailto:liontechsupport@gmail.com">
+                liontechsupport@gmail.com
+            </a>
+        </p>
+
+        <br>
+
+        <h3>Software Services</h3>
+
+        <p>
+            LionTech Software Solutions develops educational,
+            business, health, entertainment, finance,
+            travel and automotive software applications.
+        </p>
+
+        <br>
+
+        <p>
+            Customer support, software guidance,
+            product information and purchasing assistance
+            are available through LionHelper AI Assistant
+            and LionTech support.
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 LionTech Software Solutions
+            <br>
+            Created by Evan Sanders
+        </p>
+
+    </footer>
+
+</body>
+</html>
